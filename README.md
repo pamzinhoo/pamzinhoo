@@ -67,17 +67,10 @@ pam = {
 
 ### ▍stack
 
-<table>
-  <tr>
-    <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=py,git,github&theme=dark" alt="Python, Git, GitHub">
-    </td>
-    <td valign="middle" align="center">
-      <img src="assets/vibes.jpg" alt="É o vibes e o codas né" width="180"><br>
-      <sub>stack principal</sub>
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://skillicons.dev/icons?i=py,git,github&theme=dark" height="48" alt="Python, Git, GitHub">
+  <img src="assets/vibes.png" height="48" alt="É o vibes e o codas né" title="É o vibes e o codas né">
+</p>
 
 ### ▍github
 
