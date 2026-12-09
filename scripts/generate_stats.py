@@ -150,9 +150,9 @@ def stats_svg(total: int, current: int, longest: int, repos: int, stars: int,
         parts.append(f'<text x="792" y="{y}" fill="{MUTED}" font-size="13" text-anchor="end">'
                      f'{share * 100:.1f}%</text>')
 
-    # streak hint row
-    parts.append(f'<text x="28" y="170" fill="{MUTED}" font-size="12">'
-                 f'★ {stars} estrelas nos repositórios públicos</text>')
+    if stars:
+        parts.append(f'<text x="28" y="170" fill="{MUTED}" font-size="12">'
+                     f'★ {stars} estrelas nos repositórios públicos</text>')
     parts.append(f'<text x="28" y="196" fill="{BORDER}" font-size="11">'
                  f'atualizado em {date.today().isoformat()}</text>')
     return card(w, h, "".join(parts), f"Estatísticas do GitHub de {USER}")
