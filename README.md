@@ -51,18 +51,13 @@ pam = {
       <sub><code>FastAPI</code> <code>SQLAlchemy</code> <code>JavaScript</code></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/pamzinhoo/masoniz"><b>Masoniz</b></a><br>
-      <sub>Plataforma B2B multi-tenant para academias, com controle de catraca.</sub><br>
-      <sub><code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>PostgreSQL</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://github.com/pamzinhoo/limerence"><b>Limerence</b></a><br>
       <sub>Visual novel de terror psicológico + plataforma própria (bot, launcher e backend).</sub><br>
       <sub><code>Ren'Py</code> <code>FastAPI</code> <code>Discord</code></sub>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <a href="https://github.com/pamzinhoo/pam-core"><b>pam-core</b></a><br>
       <sub>Configurações e skills compartilhadas para agentes de IA nos meus projetos.</sub><br>
       <sub><code>Python</code> <code>Claude Code</code></sub>
