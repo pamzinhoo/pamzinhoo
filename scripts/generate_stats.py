@@ -27,7 +27,8 @@ BG = "#0d1117"
 BORDER = "#30363d"
 TEXT = "#f0f6fc"
 MUTED = "#8b949e"
-ACCENT = "#7c72ff"
+ACCENT = "#e6edf3"
+GRAYS = ["#f0f6fc", "#b1bac4", "#8b949e", "#6e7681", "#484f58"]
 FONT = 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace'
 
 QUERY = """
@@ -93,15 +94,13 @@ def streaks(days: list[tuple[date, int]]) -> tuple[int, int]:
 
 def top_languages(repos: list[dict], limit: int = 5) -> list[tuple[str, str, float]]:
     sizes: dict[str, int] = {}
-    colors: dict[str, str] = {}
     for repo in repos:
         for edge in repo["languages"]["edges"]:
             name = edge["node"]["name"]
             sizes[name] = sizes.get(name, 0) + edge["size"]
-            colors[name] = edge["node"]["color"] or MUTED
     total = sum(sizes.values()) or 1
     ranked = sorted(sizes.items(), key=lambda kv: kv[1], reverse=True)[:limit]
-    return [(name, colors[name], size / total) for name, size in ranked]
+    return [(name, GRAYS[i % len(GRAYS)], size / total) for i, (name, size) in enumerate(ranked)]
 
 
 def card(width: int, height: int, body: str, label: str) -> str:

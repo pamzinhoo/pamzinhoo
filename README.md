@@ -1,25 +1,45 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="pamzinhoo — backend, SaaS, game dev e automações" width="100%">
+  <img src="assets/banner.svg" alt="pamzinhoo — backend e game dev" width="100%">
 </p>
 
 <p align="center">
   <b>Oi, eu sou o Pam 👋</b><br>
-  Dev backend em formação — construo SaaS, jogos e automações.
+  Dev backend em formação — construo APIs, sistemas e jogos.
 </p>
 
 ---
 
 ### ▍sobre
 
+<table>
+  <tr>
+    <td width="60%" valign="middle">
+
 ```python
 pam = {
     "base": "Maringá, PR — Brasil",
-    "estudo": ["Ensino médio", "Técnico em Análise e Desenvolvimento de Sistemas"],
-    "foco": ["APIs com FastAPI", "SaaS multi-tenant", "game dev", "automação com n8n"],
-    "aprendendo": ["arquitetura backend", "segurança de APIs", "testes"],
-    "freela": "landing pages, sistemas sob medida e automações de WhatsApp",
+    "estudo": [
+        "Ensino médio",
+        "Técnico em Análise e Desenvolvimento de Sistemas",
+    ],
+    "foco": [
+        "APIs com FastAPI",
+        "bancos de dados com PostgreSQL",
+    ],
+    "aprendendo": [
+        "arquitetura backend",
+        "segurança de APIs",
+        "design de APIs REST",
+    ],
 }
 ```
+
+</td>
+    <td width="40%" align="center" valign="middle">
+      <img src="assets/f1.jpg" alt="Capacete de F1 em preto e branco" width="100%">
+    </td>
+  </tr>
+</table>
 
 ### ▍projetos
 
@@ -52,14 +72,17 @@ pam = {
 
 ### ▍stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,ts,react,js,html,css,lua,git,github,vscode&theme=dark&perline=12" alt="Python, FastAPI, PostgreSQL, TypeScript, React, JavaScript, HTML, CSS, Lua, Git, GitHub, VS Code">
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Ren'Py-0d1117?style=flat-square&logo=python&logoColor=white" alt="Ren'Py">
-  <img src="https://img.shields.io/badge/n8n-0d1117?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
-  <img src="https://img.shields.io/badge/Roblox_Studio-0d1117?style=flat-square&logo=roblox&logoColor=white" alt="Roblox Studio">
-</p>
+<table>
+  <tr>
+    <td valign="middle">
+      <img src="https://skillicons.dev/icons?i=py,git,github&theme=dark" alt="Python, Git, GitHub">
+    </td>
+    <td valign="middle" align="center">
+      <img src="assets/vibes.jpg" alt="É o vibes e o codas né" width="180"><br>
+      <sub>stack principal</sub>
+    </td>
+  </tr>
+</table>
 
 ### ▍github
 
