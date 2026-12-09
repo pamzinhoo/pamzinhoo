@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="pamzinhoo — backend e game dev" width="100%">
+  <img src="assets/banner.gif" alt="pamzinhoo — backend e game dev" width="100%">
 </p>
 
 <p align="center">
