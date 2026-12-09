@@ -11,10 +11,6 @@
 
 ### ▍sobre
 
-<table>
-  <tr>
-    <td width="60%" valign="middle">
-
 ```python
 pam = {
     "base": "Maringá, PR — Brasil",
@@ -33,13 +29,6 @@ pam = {
     ],
 }
 ```
-
-</td>
-    <td width="40%" align="center" valign="middle">
-      <img src="assets/f1.jpg" alt="Capacete de F1 em preto e branco" width="100%">
-    </td>
-  </tr>
-</table>
 
 ### ▍projetos
 
@@ -69,7 +58,6 @@ pam = {
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,git,github&theme=dark" height="48" alt="Python, Git, GitHub">
-  <img src="assets/vibes.png" height="48" alt="É o vibes e o codas né" title="É o vibes e o codas né">
 </p>
 
 ### ▍github
